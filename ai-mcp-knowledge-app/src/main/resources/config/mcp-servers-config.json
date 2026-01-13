@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "D:\\javadevelop\\NVM\\nvm\\v22.20.0\\npx.cmd",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem@2025.3.28",
+        "C:\\Users\\zrq\\Desktop",
+        "C:\\Users\\zrq\\Desktop\\mcp_test"
+      ]
+    }
+  }
+}
+
