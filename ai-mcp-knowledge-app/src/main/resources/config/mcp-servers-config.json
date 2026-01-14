@@ -9,6 +9,16 @@
         "C:\\Users\\zrq\\Desktop\\mcp_test"
       ]
     }
+  },
+  "mcp-server-computer": {
+    "command": {
+      "command": "D:\\JavaJDKALL\\JDK17\\bin\\java.exe",
+      "args": [
+        "-Dspring.ai.mcp.server.stdio=true",
+        "-jar",
+        "D:\\javadevelop\\Maven_repository_3.9.3\\com\\example\\ai-mcp-server-computer\\1.0.0\\mcp-server-computer-1.0.0.jar"
+      ]
+    }
   }
 }
 

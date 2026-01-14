@@ -11,6 +11,7 @@
 
     <modules>
         <module>ai-mcp-knowledge-app</module>
+        <module>ai-mcp-server-computer</module>
     </modules>
 
     <properties>
